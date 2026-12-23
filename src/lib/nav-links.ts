@@ -9,5 +9,4 @@ export const navItems: NavItem[] = [
   { type: "anchor", hash: "who" },
   { type: "anchor", hash: "services" },
   { type: "anchor", hash: "contact" },
-  { type: "route", href: "/tickets" },
 ];

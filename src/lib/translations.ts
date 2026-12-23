@@ -1,7 +1,7 @@
 export const translations = {
   en: {
     nav: {
-      links: ["Who We Are", "Services", "Contact", "Tickets"],
+      links: ["Who We Are", "Services", "Contact"],
       cta: "Book Your Free Consultation",
     },
     hero: {
@@ -146,7 +146,7 @@ export const translations = {
   },
   ar: {
     nav: {
-      links: ["من نحن", "الخدمات", "تواصل معنا", "التذاكر"],
+      links: ["من نحن", "الخدمات", "تواصل معنا"],
       cta: "احصل على استشارة مجانية",
     },
     hero: {

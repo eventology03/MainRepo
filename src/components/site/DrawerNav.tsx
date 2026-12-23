@@ -85,14 +85,6 @@ export function DrawerNav({ onOpenPreferences }: { onOpenPreferences: () => void
             </sup>
           </Link>
         ))}
-        <Link
-          to="/tickets"
-          onClick={() => setOpen(false)}
-          className="flex items-baseline gap-2 border-b border-hairline py-4 text-xl transition-opacity hover:opacity-60 md:text-2xl"
-        >
-          {c.nav.tickets}
-          <sup className="font-mono text-[9px] opacity-50">05</sup>
-        </Link>
 
         <button
           type="button"
@@ -104,7 +96,7 @@ export function DrawerNav({ onOpenPreferences }: { onOpenPreferences: () => void
           className="mt-auto border-t border-hairline pt-4 text-start text-xl text-accent transition-opacity hover:opacity-60 md:text-2xl"
         >
           {c.prefs}
-          <sup className="font-mono text-[9px] opacity-50">06</sup>
+          <sup className="font-mono text-[9px] opacity-50">05</sup>
           <span className="eyebrow mt-1.5 block">{c.prefsHint}</span>
         </button>
       </nav>
