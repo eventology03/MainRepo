@@ -9,15 +9,6 @@ import { ServicesSection, SectionRule } from "@/components/site/ServicesSection"
 
 export const Route = createFileRoute("/")({
   component: Index,
-  head: () => ({
-    meta: [
-      {
-        property: "og:image",
-        content:
-          "https://id-preview--f309e2b4-d0ad-4432-9157-51b77d6741d3.lovable.app/og.jpg",
-      },
-    ],
-  }),
 });
 
 function Index() {
@@ -26,7 +17,7 @@ function Index() {
   const hash = useRouterState({ select: (s) => s.location.hash });
   const [gateSignal, setGateSignal] = useState(0);
 
-  // Cross-route Link navigations (e.g. from /tickets to /#services) land here
+  // Cross-route Link navigations (from another page to /#services) land here
   // before the target section has mounted, so the router's own hash-scroll
   // fires too early and silently no-ops. Retry once the sections are in the DOM.
   // Arrival only: a same-page hash change must keep the browser's smooth scroll
@@ -157,9 +148,6 @@ function Index() {
             </Link>
             <Link to="/" hash="contact" className="py-1 text-sm hover:text-accent">
               {c.nav.contact}
-            </Link>
-            <Link to="/tickets" className="py-1 text-sm hover:text-accent">
-              {c.nav.tickets}
             </Link>
           </div>
           <div>
