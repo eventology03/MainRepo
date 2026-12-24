@@ -1,12 +1,12 @@
 // Copy for the staged homepage. Self-contained on purpose: translations.ts is
 // managed through the Lovable editor, and this page's strings don't overlap with
 // the ones the other routes use.
-import svc01 from "@/assets/services/01-planning-and-management.jpg";
-import svc02 from "@/assets/services/02-on-site-supervision.jpg";
-import svc03 from "@/assets/services/03-equipment-and-decor.jpg";
-import svc04 from "@/assets/services/04-hospitality-and-catering.jpg";
-import svc05 from "@/assets/services/05-technical-and-visual-production.jpg";
-import svc06 from "@/assets/services/06-visual-identity-and-design.jpg";
+import svc01 from "@/assets/services/01-planning-and-management.webp";
+import svc02 from "@/assets/services/02-on-site-supervision.webp";
+import svc03 from "@/assets/services/03-equipment-and-decor.webp";
+import svc04 from "@/assets/services/04-hospitality-and-catering.webp";
+import svc05 from "@/assets/services/05-technical-and-visual-production.webp";
+import svc06 from "@/assets/services/06-visual-identity-and-design.webp";
 
 export const serviceImages = [svc01, svc02, svc03, svc04, svc05, svc06];
 

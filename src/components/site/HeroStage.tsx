@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { useLanguage } from "@/lib/language-context";
 import { homeCopy } from "@/lib/home-copy";
-import mark from "@/assets/mark-fill.png";
+import mark from "@/assets/mark-fill.webp";
 
 const clamp = (v: number, a: number, b: number) => (v < a ? a : v > b ? b : v);
 
