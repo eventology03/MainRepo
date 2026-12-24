@@ -9,15 +9,6 @@ import { ServicesSection, SectionRule } from "@/components/site/ServicesSection"
 
 export const Route = createFileRoute("/")({
   component: Index,
-  head: () => ({
-    meta: [
-      {
-        property: "og:image",
-        content:
-          "https://id-preview--f309e2b4-d0ad-4432-9157-51b77d6741d3.lovable.app/og.jpg",
-      },
-    ],
-  }),
 });
 
 function Index() {
